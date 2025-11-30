@@ -1,0 +1,39 @@
+{
+  "total_files": 511,
+  "total_documents": 956,
+  "unique_diseases": 25,
+  "avg_words_per_doc": 287.2228033472803,
+  "disease_distribution": {
+    "Acute Coronary Syndrome": 141,
+    "Heart Failure": 110,
+    "Stroke": 72,
+    "Gastritis": 68,
+    "Gastro-oesophageal Reflux Disease": 63,
+    "Multiple Sclerosis": 63,
+    "Pulmonary Embolism": 57,
+    "Pneumonia": 45,
+    "Peptic Ulcer Disease": 44,
+    "Hypertension": 42,
+    "COPD": 27,
+    "Adrenal Insufficiency": 26,
+    "Epilepsy": 24,
+    "Diabetes": 23,
+    "Cardiomyopathy": 21,
+    "Thyroid Disease": 21,
+    "Aortic Dissection": 20,
+    "Asthma": 17,
+    "Atrial Fibrillation": 16,
+    "Alzheimer": 14,
+    "Migraine": 14,
+    "Pituitary Disease": 12,
+    "Upper Gastrointestinal Bleeding": 9,
+    "Tuberculosis": 5,
+    "Hyperlipidemia": 2
+  },
+  "text_statistics": {
+    "avg_chars_per_file": 3220.812133072407,
+    "avg_words_per_file": 488.52054794520546,
+    "min_chars": 485,
+    "max_chars": 11931
+  }
+}
